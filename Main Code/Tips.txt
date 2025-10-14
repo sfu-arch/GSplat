@@ -1,0 +1,6 @@
+To run the code, do the followings:
+	Open a Terminal
+	Navigate to the file's folder
+	Run:
+		nvcc -O3 Parallel_Gaussian_Splatting.cu -o gsplat -arch=sm_70
+		./gsplat
